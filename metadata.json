@@ -1,0 +1,6 @@
+{
+  "name": "全网通物联网连接管理平台",
+  "description": "中国移动全网通物联网连接管理平台分类字典管理界面，支持字典项的增删改查、树形展示及状态筛选。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
